@@ -37,6 +37,7 @@ class RakutenTVDownloadBase(TVDownloadBase):
 
     FINALIZE_DELAY = 3  # let the reactor paint 100% before the next region resets it to 0%
     SILENT_IN_PROGRESS_TEXT = _("A silent download is in progress.")
+    WAITING_FOR_OTHER_TEXT = _("Waiting for the update of another plugin...")
     PICONS_LABEL = _("picons")
     FETCHING_PICONS_TEXT = _("Fetching picons...")
     UPDATE_COMPLETED_TEXT = _("Live-TV update completed")
