@@ -1004,3 +1004,6 @@ msgstr ""
 
 msgid "Zimbabwe"
 msgstr ""
+
+msgid "Select directory"
+msgstr ""

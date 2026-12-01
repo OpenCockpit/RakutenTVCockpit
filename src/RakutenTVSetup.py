@@ -16,9 +16,10 @@ from .CockpitTVDownload import removeBouquetVariants
 from .PiconFetcher import PiconFetcher
 from .Variables import BOUQUET_FILE
 from .Version import VERSION
+from .DirectorySetup import DirectorySetup
 
 
-class RakutenTVSetup(Setup):
+class RakutenTVSetup(DirectorySetup, Setup):
     def __init__(self, session):
         Setup.__init__(self, session, setup="Rakuten TV")
         if "key_yellow" not in self:
