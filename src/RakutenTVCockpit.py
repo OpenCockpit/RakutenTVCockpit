@@ -46,6 +46,7 @@ class RakutenTVCockpit(Screen, HelpableScreen):
         Screen.__init__(self, session)
         self.skinName = "RakutenTVCockpit"
         HelpableScreen.__init__(self)
+        self.closed = False    # set by close(): what is still being loaded is ignored when it arrives
         self.service_center = ServiceCenter()
         self.last_service = None
 
@@ -163,6 +164,8 @@ class RakutenTVCockpit(Screen, HelpableScreen):
         self["info"].setText(text)   # the skin shows the text and its canvas only when there is text (ConditionalShowHide)
 
     def downloadPostersCallback(self, filename, name):
+        if self.isClosed():
+            return
         if name == self.picname:
             self.showPoster(filename, name)
 
@@ -181,6 +184,8 @@ class RakutenTVCockpit(Screen, HelpableScreen):
         threads.deferToThread(rakutenRequest.getLiveCategories, self.region).addCallback(self._getCategoriesCallback)
 
     def _getCategoriesCallback(self, categories):
+        if self.isClosed():
+            return
         if not categories:
             self.session.open(MessageBox, _("There is no data for %s. It may be caused by geo-blocking, or Rakuten TV may not be available in your region.") % REGION_NAMES.get(self.region, self.region), type=MessageBox.TYPE_ERROR, timeout=10)
         else:
@@ -355,7 +360,11 @@ class RakutenTVCockpit(Screen, HelpableScreen):
                 self.getCategories()
         self.session.openWithCallback(loadSetupCallback, RakutenTVSetup)
 
+    def isClosed(self):
+        return self.closed is not False    # None once enigma2 has torn the screen down
+
     def close(self, *_args, **_kwargs):
+        self.closed = True
         if self.updatebutton in Silent.afterUpdate:
             Silent.afterUpdate.remove(self.updatebutton)
         Screen.close(self)
