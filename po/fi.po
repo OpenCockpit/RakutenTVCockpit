@@ -1,0 +1,1014 @@
+# Finnish translation for RakutenTVCockpit.
+# This file is distributed under the same license as the RakutenTVCockpit package.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 07:06+0200\n"
+"PO-Revision-Date: 2026-12-10 08:06+0200\n"
+"Last-Translator: Orlandox\n"
+"Language-Team: Orlandox\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid "Infobar/Play"
+msgstr "Tietopalkki/Toista"
+
+msgid "Play/Pause"
+msgstr "Toista/Tauko"
+
+msgid "Stop playback"
+msgstr "Pysäytä toisto"
+
+msgid "Skip forward"
+msgstr "Hyppää eteenpäin"
+
+msgid "Skip backward"
+msgstr "Hyppää taaksepäin"
+
+msgid "EPG Info"
+msgstr "EPG:n tiedot"
+
+msgid "Do you want to resume playback at position: %d:%02d:%02d?"
+msgstr "Haluatko jatkaa toistoa kohdasta: %d:%02d:%02d?"
+
+msgid "End"
+msgstr "Loppu"
+
+msgid "service name"
+msgstr "kanavan nimi"
+
+msgid "service reference"
+msgstr "kanavan referenssi"
+
+msgid "None"
+msgstr "Ei mitään"
+
+msgid "Yes"
+msgstr "Kyllä"
+
+msgid "No"
+msgstr "Ei"
+
+msgid "beginning"
+msgstr "alku"
+
+msgid "Afghanistan"
+msgstr "Afganistan"
+
+msgid "Aland Islands"
+msgstr "Ahvenanmaa"
+
+msgid "Albania"
+msgstr "Albania"
+
+msgid "Algeria"
+msgstr "Algeria"
+
+msgid "American Samoa"
+msgstr "Amerikan Samoa"
+
+msgid "Andorra"
+msgstr "Andorra"
+
+msgid "Angola"
+msgstr "Angola"
+
+msgid "Anguilla"
+msgstr "Anguilla"
+
+msgid "Antarctica"
+msgstr "Etelämanner"
+
+msgid "Antigua and Barbuda"
+msgstr "Antigua ja Barbuda"
+
+msgid "Argentina"
+msgstr "Argentiina"
+
+msgid "Armenia"
+msgstr "Armenia"
+
+msgid "Aruba"
+msgstr "Aruba"
+
+msgid "Australia"
+msgstr "Australia"
+
+msgid "Austria"
+msgstr "Itävalta"
+
+msgid "Azerbaijan"
+msgstr "Azerbaidžan"
+
+msgid "Bahamas"
+msgstr "Bahama"
+
+msgid "Bahrain"
+msgstr "Bahrain"
+
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+msgid "Barbados"
+msgstr "Barbados"
+
+msgid "Belarus"
+msgstr "Valko-Venäjä"
+
+msgid "Belgium"
+msgstr "Belgia"
+
+msgid "Belize"
+msgstr "Belize"
+
+msgid "Benin"
+msgstr "Benin"
+
+msgid "Bermuda"
+msgstr "Bermuda"
+
+msgid "Bhutan"
+msgstr "Bhutan"
+
+msgid "Bolivia (Plurinational State of)"
+msgstr "Bolivia"
+
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius ja Saba"
+
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia ja Hertsegovina"
+
+msgid "Botswana"
+msgstr "Botswana"
+
+msgid "Bouvet Island"
+msgstr "Bouvetin saari"
+
+msgid "Brazil"
+msgstr "Brasilia"
+
+msgid "British Indian Ocean Territory"
+msgstr "Brittiläinen Intian valtameren alue"
+
+msgid "Brunei Darussalam"
+msgstr "Brunei"
+
+msgid "Bulgaria"
+msgstr "Bulgaria"
+
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+msgid "Burundi"
+msgstr "Burundi"
+
+msgid "Cabo Verde"
+msgstr "Kap Verde"
+
+msgid "Cambodia"
+msgstr "Kambodža"
+
+msgid "Cameroon"
+msgstr "Kamerun"
+
+msgid "Canada"
+msgstr "Kanada"
+
+msgid "Cayman Islands"
+msgstr "Caymansaaret"
+
+msgid "Central African Republic"
+msgstr "Keski-Afrikan tasavalta"
+
+msgid "Chad"
+msgstr "Tšad"
+
+msgid "Chile"
+msgstr "Chile"
+
+msgid "China"
+msgstr "Kiina"
+
+msgid "Christmas Island"
+msgstr "Joulusaari"
+
+msgid "Cocos (Keeling) Islands"
+msgstr "Kookossaaret"
+
+msgid "Colombia"
+msgstr "Kolumbia"
+
+msgid "Comoros"
+msgstr "Komorit"
+
+msgid "Congo"
+msgstr "Kongo"
+
+msgid "Congo (Democratic Republic of the)"
+msgstr "Kongon demokraattinen tasavalta"
+
+msgid "Cook Islands"
+msgstr "Cookinsaaret"
+
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+msgid "Cote d'Ivoire"
+msgstr "Norsunluurannikko"
+
+msgid "Croatia"
+msgstr "Kroatia"
+
+msgid "Cuba"
+msgstr "Kuuba"
+
+msgid "Curacao"
+msgstr "Curaçao"
+
+msgid "Cyprus"
+msgstr "Kypros"
+
+msgid "Czechia"
+msgstr "Tšekki"
+
+msgid "Denmark"
+msgstr "Tanska"
+
+msgid "Djibouti"
+msgstr "Djibouti"
+
+msgid "Dominica"
+msgstr "Dominica"
+
+msgid "Dominican Republic"
+msgstr "Dominikaaninen tasavalta"
+
+msgid "Ecuador"
+msgstr "Ecuador"
+
+msgid "Egypt"
+msgstr "Egypti"
+
+msgid "El Salvador"
+msgstr "El Salvador"
+
+msgid "Equatorial Guinea"
+msgstr "Päiväntasaajan Guinea"
+
+msgid "Eritrea"
+msgstr "Eritrea"
+
+msgid "Estonia"
+msgstr "Viro"
+
+msgid "Ethiopia"
+msgstr "Etiopia"
+
+msgid "Falkland Islands (Malvinas)"
+msgstr "Falklandinsaaret"
+
+msgid "Faroe Islands"
+msgstr "Färsaaret"
+
+msgid "Fiji"
+msgstr "Fidži"
+
+msgid "Finland"
+msgstr "Suomi"
+
+msgid "France"
+msgstr "Ranska"
+
+msgid "French Guiana"
+msgstr "Ranskan Guayana"
+
+msgid "French Polynesia"
+msgstr "Ranskan Polynesia"
+
+msgid "French Southern Territories"
+msgstr "Ranskan eteläiset ja antarktiset alueet"
+
+msgid "Gabon"
+msgstr "Gabon"
+
+msgid "Gambia"
+msgstr "Gambia"
+
+msgid "Georgia"
+msgstr "Georgia"
+
+msgid "Germany"
+msgstr "Saksa"
+
+msgid "Ghana"
+msgstr "Ghana"
+
+msgid "Gibraltar"
+msgstr "Gibraltar"
+
+msgid "Greece"
+msgstr "Kreikka"
+
+msgid "Greenland"
+msgstr "Grönlanti"
+
+msgid "Grenada"
+msgstr "Grenada"
+
+msgid "Guadeloupe"
+msgstr "Guadeloupe"
+
+msgid "Guam"
+msgstr "Guam"
+
+msgid "Guatemala"
+msgstr "Guatemala"
+
+msgid "Guernsey"
+msgstr "Guernsey"
+
+msgid "Guinea"
+msgstr "Guinea"
+
+msgid "Guinea-Bissau"
+msgstr "Guinea-Bissau"
+
+msgid "Guyana"
+msgstr "Guyana"
+
+msgid "Haiti"
+msgstr "Haiti"
+
+msgid "Heard Island and McDonald Islands"
+msgstr "Heard ja McDonaldinsaaret"
+
+msgid "Holy See"
+msgstr "Pyhä istuin"
+
+msgid "Honduras"
+msgstr "Honduras"
+
+msgid "Hong Kong"
+msgstr "Hongkong"
+
+msgid "Hungary"
+msgstr "Unkari"
+
+msgid "Iceland"
+msgstr "Islanti"
+
+msgid "India"
+msgstr "Intia"
+
+msgid "Indonesia"
+msgstr "Indonesia"
+
+msgid "Iran (Islamic Republic of)"
+msgstr "Iran"
+
+msgid "Iraq"
+msgstr "Irak"
+
+msgid "Ireland"
+msgstr "Irlanti"
+
+msgid "Isle of Man"
+msgstr "Mansaari"
+
+msgid "Israel"
+msgstr "Israel"
+
+msgid "Italy"
+msgstr "Italia"
+
+msgid "Jamaica"
+msgstr "Jamaika"
+
+msgid "Japan"
+msgstr "Japani"
+
+msgid "Jersey"
+msgstr "Jersey"
+
+msgid "Jordan"
+msgstr "Jordania"
+
+msgid "Kazakhstan"
+msgstr "Kazakstan"
+
+msgid "Kenya"
+msgstr "Kenia"
+
+msgid "Kiribati"
+msgstr "Kiribati"
+
+msgid "Korea (Democratic People's Republic of)"
+msgstr "Pohjois-Korea"
+
+msgid "Korea (Republic of)"
+msgstr "Etelä-Korea"
+
+msgid "Kuwait"
+msgstr "Kuwait"
+
+msgid "Kyrgyzstan"
+msgstr "Kirgisia"
+
+msgid "Lao People's Democratic Republic"
+msgstr "Laos"
+
+msgid "Latvia"
+msgstr "Latvia"
+
+msgid "Lebanon"
+msgstr "Libanon"
+
+msgid "Lesotho"
+msgstr "Lesotho"
+
+msgid "Liberia"
+msgstr "Liberia"
+
+msgid "Libya"
+msgstr "Libya"
+
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+msgid "Lithuania"
+msgstr "Liettua"
+
+msgid "Luxembourg"
+msgstr "Luxemburg"
+
+msgid "Macao"
+msgstr "Macao"
+
+msgid "Macedonia (the former Yugoslav Republic of)"
+msgstr "Pohjois-Makedonia"
+
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgid "Malawi"
+msgstr "Malawi"
+
+msgid "Malaysia"
+msgstr "Malesia"
+
+msgid "Maldives"
+msgstr "Malediivit"
+
+msgid "Mali"
+msgstr "Mali"
+
+msgid "Malta"
+msgstr "Malta"
+
+msgid "Marshall Islands"
+msgstr "Marshallinsaaret"
+
+msgid "Martinique"
+msgstr "Martinique"
+
+msgid "Mauritania"
+msgstr "Mauritania"
+
+msgid "Mauritius"
+msgstr "Mauritius"
+
+msgid "Mayotte"
+msgstr "Mayotte"
+
+msgid "Mexico"
+msgstr "Meksiko"
+
+msgid "Micronesia (Federated States of)"
+msgstr "Mikronesia"
+
+msgid "Moldova (Republic of)"
+msgstr "Moldova"
+
+msgid "Monaco"
+msgstr "Monaco"
+
+msgid "Mongolia"
+msgstr "Mongolia"
+
+msgid "Montenegro"
+msgstr "Montenegro"
+
+msgid "Montserrat"
+msgstr "Montserrat"
+
+msgid "Morocco"
+msgstr "Marokko"
+
+msgid "Mozambique"
+msgstr "Mosambik"
+
+msgid "Myanmar"
+msgstr "Myanmar"
+
+msgid "Namibia"
+msgstr "Namibia"
+
+msgid "Nauru"
+msgstr "Nauru"
+
+msgid "Nepal"
+msgstr "Nepal"
+
+msgid "Netherlands"
+msgstr "Alankomaat"
+
+msgid "New Caledonia"
+msgstr "Uusi-Kaledonia"
+
+msgid "New Zealand"
+msgstr "Uusi-Seelanti"
+
+msgid "Nicaragua"
+msgstr "Nicaragua"
+
+msgid "Niger"
+msgstr "Niger"
+
+msgid "Nigeria"
+msgstr "Nigeria"
+
+msgid "Niue"
+msgstr "Niue"
+
+msgid "Norfolk Island"
+msgstr "Norfolkinsaari"
+
+msgid "Northern Mariana Islands"
+msgstr "Pohjois-Mariaanit"
+
+msgid "Norway"
+msgstr "Norja"
+
+msgid "Oman"
+msgstr "Oman"
+
+msgid "Pakistan"
+msgstr "Pakistan"
+
+msgid "Palau"
+msgstr "Palau"
+
+msgid "Palestine, State of"
+msgstr "Palestiina"
+
+msgid "Panama"
+msgstr "Panama"
+
+msgid "Papua New Guinea"
+msgstr "Papua-Uusi-Guinea"
+
+msgid "Paraguay"
+msgstr "Paraguay"
+
+msgid "Peru"
+msgstr "Peru"
+
+msgid "Philippines"
+msgstr "Filippiinit"
+
+msgid "Pitcairn"
+msgstr "Pitcairn"
+
+msgid "Poland"
+msgstr "Puola"
+
+msgid "Portugal"
+msgstr "Portugali"
+
+msgid "Puerto Rico"
+msgstr "Puerto Rico"
+
+msgid "Qatar"
+msgstr "Qatar"
+
+msgid "Reunion"
+msgstr "Réunion"
+
+msgid "Romania"
+msgstr "Romania"
+
+msgid "Russian Federation"
+msgstr "Venäjä"
+
+msgid "Rwanda"
+msgstr "Ruanda"
+
+msgid "Saint Barthelemy"
+msgstr "Saint-Barthélemy"
+
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Saint Helena, Ascension ja Tristan da Cunha"
+
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts ja Nevis"
+
+msgid "Saint Lucia"
+msgstr "Saint Lucia"
+
+msgid "Saint Martin (French part)"
+msgstr "Saint-Martin"
+
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint-Pierre ja Miquelon"
+
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent ja Grenadiinit"
+
+msgid "Samoa"
+msgstr "Samoa"
+
+msgid "San Marino"
+msgstr "San Marino"
+
+msgid "Sao Tome and Principe"
+msgstr "São Tomé ja Príncipe"
+
+msgid "Saudi Arabia"
+msgstr "Saudi-Arabia"
+
+msgid "Senegal"
+msgstr "Senegal"
+
+msgid "Serbia"
+msgstr "Serbia"
+
+msgid "Seychelles"
+msgstr "Seychellit"
+
+msgid "Sierra Leone"
+msgstr "Sierra Leone"
+
+msgid "Singapore"
+msgstr "Singapore"
+
+msgid "Sint Maarten (Dutch part)"
+msgstr "Sint Maarten"
+
+msgid "Slovakia"
+msgstr "Slovakia"
+
+msgid "Slovenia"
+msgstr "Slovenia"
+
+msgid "Solomon Islands"
+msgstr "Salomonsaaret"
+
+msgid "Somalia"
+msgstr "Somalia"
+
+msgid "South Africa"
+msgstr "Etelä-Afrikka"
+
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Etelä-Georgia ja Eteläiset Sandwichsaaret"
+
+msgid "South Sudan"
+msgstr "Etelä-Sudan"
+
+msgid "Spain"
+msgstr "Espanja"
+
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+msgid "Sudan"
+msgstr "Sudan"
+
+msgid "Suriname"
+msgstr "Suriname"
+
+msgid "Svalbard and Jan Mayen"
+msgstr "Huippuvuoret ja Jan Mayen"
+
+msgid "Swaziland"
+msgstr "Swazimaa"
+
+msgid "Sweden"
+msgstr "Ruotsi"
+
+msgid "Switzerland"
+msgstr "Sveitsi"
+
+msgid "Syrian Arab Republic"
+msgstr "Syyria"
+
+msgid "Taiwan"
+msgstr "Taiwan"
+
+msgid "Tajikistan"
+msgstr "Tadžikistan"
+
+msgid "Tanzania, United Republic of"
+msgstr "Tansania"
+
+msgid "Thailand"
+msgstr "Thaimaa"
+
+msgid "Timor-Leste"
+msgstr "Itä-Timor"
+
+msgid "Togo"
+msgstr "Togo"
+
+msgid "Tokelau"
+msgstr "Tokelau"
+
+msgid "Tonga"
+msgstr "Tonga"
+
+msgid "Trinidad and Tobago"
+msgstr "Trinidad ja Tobago"
+
+msgid "Tunisia"
+msgstr "Tunisia"
+
+msgid "Turkey"
+msgstr "Turkki"
+
+msgid "Turkmenistan"
+msgstr "Turkmenistan"
+
+msgid "Turks and Caicos Islands"
+msgstr "Turks- ja Caicossaaret"
+
+msgid "Tuvalu"
+msgstr "Tuvalu"
+
+msgid "Uganda"
+msgstr "Uganda"
+
+msgid "Ukraine"
+msgstr "Ukraina"
+
+msgid "United Arab Emirates"
+msgstr "Yhdistyneet arabiemiirikunnat"
+
+msgid "United Kingdom"
+msgstr "Yhdistynyt kuningaskunta"
+
+msgid "United States of America"
+msgstr "Yhdysvallat"
+
+msgid "United States Minor Outlying Islands"
+msgstr "Yhdysvaltain erillissaaret"
+
+msgid "Uruguay"
+msgstr "Uruguay"
+
+msgid "Uzbekistan"
+msgstr "Uzbekistan"
+
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+msgid "Venezuela (Bolivarian Republic of)"
+msgstr "Venezuela"
+
+msgid "Viet Nam"
+msgstr "Vietnam"
+
+msgid "Virgin Islands (British)"
+msgstr "Brittiläiset Neitsytsaaret"
+
+msgid "Virgin Islands (U.S.)"
+msgstr "Yhdysvaltain Neitsytsaaret"
+
+msgid "Wallis and Futuna"
+msgstr "Wallis ja Futuna"
+
+msgid "Western Sahara"
+msgstr "Länsi-Sahara"
+
+msgid "Yemen"
+msgstr "Jemen"
+
+msgid "Zambia"
+msgstr "Sambia"
+
+msgid "Zimbabwe"
+msgstr "Zimbabwe"
+
+msgid "Select directory"
+msgstr "Valitse hakemisto"
+
+msgid "RakutenTVCockpit"
+msgstr "RakutenTVCockpit"
+
+msgid "Live-TV Bouquet Management"
+msgstr "Live-TV -suosikkilistojen hallinta"
+
+msgid "Download Rakuten TV bouquet and picons"
+msgstr "Lataa Rakuten TV:n suosikkilistat ja kanavalogot"
+
+msgid "Silently download Rakuten TV"
+msgstr "Lataa Rakuten TV hiljaisesti"
+
+msgid "%s has been updated. Restart Enigma2 now to use the new version?"
+msgstr "%s on päivitetty. Käynnistetäänkö Enigma2 uudelleen nyt uuden version käyttöönottamiseksi?"
+
+msgid "A newer %s package is available. Do you want to install it now?"
+msgstr "Uudempi %s-paketti on saatavilla. Haluatko asentaa sen nyt?"
+
+msgid "Do you want to resume this playback?"
+msgstr "Haluatko jatkaa tätä toistoa?"
+
+msgid "Resume position at %s"
+msgstr "Jatka paikasta %s"
+
+msgid "Channel Categories"
+msgstr "Kanavakategoriat"
+
+msgid "Loading data... Please wait"
+msgstr "Ladataan dataa... odota"
+
+msgid "Exit"
+msgstr "Poistu"
+
+msgid "TMDb Search"
+msgstr "TMDb-haku"
+
+msgid "IMDb Search"
+msgstr "IMDB-haku"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Go forward one level including starting playback"
+msgstr "Siirry yksi taso eteenpäin, mukaan lukien toiston aloittaminen"
+
+msgid "Go back one level including exiting"
+msgstr "Siirry yksi taso taaksepäin, mukaan lukien poistuminen"
+
+msgid "Create or update Rakuten TV live bouquets"
+msgstr "Luo tai päivitä RakutenTV:n Live-suosikkilistat"
+
+msgid "Go back one level"
+msgstr "Siirry yksi taso taaksepäin"
+
+msgid "Open the plugin configuration screen"
+msgstr "Avaa lisäosan asetukset"
+
+msgid "Search for information in %s"
+msgstr "Hae tietoa kohteesta %s"
+
+msgid "The Movie Database"
+msgstr "The Movie Database"
+
+msgid "the Internet Movie Database"
+msgstr "the Internet Movie Database"
+
+msgid "Rakuten TV"
+msgstr "Rakuten TV"
+
+msgid "There is no data for %s. It may be caused by geo-blocking, or Rakuten TV may not be available in your region."
+msgstr "Kohteelle %s ei löytynyt tietoja. Tämä voi johtua maarajoituksista, tai Rakuten TV ei välttämättä ole saatavilla alueellasi."
+
+msgid "All"
+msgstr "Kaikki"
+
+msgid "Select a Live-TV bouquet to update"
+msgstr "Valitse päivitettävä live-TV- suosikkilista"
+
+msgid ""
+"The Rakuten TV bouquets for %s in your channel list have been updated.\n"
+"\n"
+"They will now be rebuilt automatically every 5 hours."
+msgstr ""
+"Kanavaluettelosi Rakuten TV -suosikkilistat alueelle %s on päivitetty.\n"
+"\n"
+"Ne päivitetään jatkossa automaattisesti 5 tunnin välein."
+
+msgid "Update Live-TV Bouquet"
+msgstr "Päivitä Live-TV -suosikkilista"
+
+msgid "Live-TV Bouquet last updated:"
+msgstr "Live-TV -suosikkilista päivitetty viimeksi:"
+
+msgid "Live-TV Bouquet needs updating. Press GREEN."
+msgstr "Live-TV -suosikkilista on päivitettävä. Paina VIHREÄÄ."
+
+msgid "Create Live-TV Bouquet"
+msgstr "Luo Live-TV -suosikkilista"
+
+msgid "A silent download is in progress."
+msgstr "Hiljainen lataus käynnissä."
+
+msgid "Waiting for the update of another plugin..."
+msgstr "Odotetaan toisen lisäosan päivitystä..."
+
+msgid "picons"
+msgstr "kanavalogot"
+
+msgid "Fetching picons..."
+msgstr "Noudetaan kanavalogoja..."
+
+msgid "Live-TV update completed"
+msgstr "Live-TV:n päivitys valmis"
+
+msgid "Processing data..."
+msgstr "Käsitellään tietoja..."
+
+msgid "Waiting for Channel: "
+msgstr "Odotetaan kanavaa: "
+
+msgid "EPGImport plugin not found - please install it to get EPG data for Rakuten TV."
+msgstr "EPGImport-lisäosaa ei löydy – asenna se saadaksesi Rakuten TV:n EPG-tiedot."
+
+msgid "The download is in progress. Exit now?"
+msgstr "Lataus käynnissä. Poistutaanko nyt?"
+
+msgid "Rakuten TV updating"
+msgstr "Päivitetään Rakuten TV:tä"
+
+msgid "Please wait..."
+msgstr "Odota..."
+
+msgid "Updating: Rakuten TV %s"
+msgstr "Päivitetään: Rakuten TV %s"
+
+msgid "Rakuten TV refused the request for %s (HTTP %s). It may be geo-blocked."
+msgstr "Rakuten TV hylkäsi pyynnön kohteelle %s (HTTP %s). Kyseessä voi olla maantieteellinen rajoitus."
+
+msgid "Rakuten TV could not be reached for %s%s. Try again later."
+msgstr "Rakuten TV:hen %s%s ei saatu yhteyttä . Yritä myöhemmin uudelleen."
+
+msgid "Rakuten TV lists channels for %s, but no stream address could be resolved for any of them. The streams may be geo-blocked or unavailable."
+msgstr "Rakuten TV luettelee kanavia kohteelle %s, mutta yhdellekään niistä ei löytynyt striimi-osoitetta. Striimit saattavat olla maantieteellisesti rajoitettuja tai poissa käytöstä."
+
+msgid "Rakuten TV has no channels for %s. It may not be available in your region."
+msgstr "Rakuten TV:ssä ei ole kanavia kohteelle %s. Se ei ehkä ole saatavilla alueellasi."
+
+msgid "Remove picons"
+msgstr "Poista kanavalogot"
+
+msgid "Rakuten TV Setup Actions"
+msgstr "Rakuten TV -asetustoiminnot"
+
+msgid "Remove Live-TV Bouquet"
+msgstr "Poista LiveTV-suosikkilista"
+
+msgid "Rakuten TV Setup"
+msgstr "Rakuten TV:n asetukset"
+
+msgid "Region"
+msgstr "Alue"
+
+msgid "Select the region for the channel list."
+msgstr "Valitse kanavalistan alue."
+
+msgid "Live-TV bouquet %s"
+msgstr "LiveTV-suosikkilista %s"
+
+msgid "Region for which Live-TV bouquet %s will be created."
+msgstr "Alue, jolle Live-TV-suosikkilista %s luodaan."
+
+msgid "Picon type"
+msgstr "Kanavalogojen tyyppi"
+
+msgid "Using service name picons means they will continue to work even if the service reference changes."
+msgstr "Kanavanimipohjaisten (SNP) kanavalogojen käyttäminen tarkoittaa, että ne toimivat edelleen, vaikka kanavan referenssi muuttuisi."
+
+msgid "Automatic update check"
+msgstr "Automaattinen päivitysten tarkistus"
+
+msgid "Automatically check for a newer package update when the plugin GUI is opened."
+msgstr "Tarkista automaattisesti uudemmat pakettipäivitykset, kun lisäosan graafinen käyttöliittymä avataan."
+
+msgid "Data location"
+msgstr "Tietojen sijainti"
+
+msgid "Location the configuration data are stored in."
+msgstr "Sijainti, johon konfiguraatiotiedot on tallennettu."
+
+msgid "Stream proxy"
+msgstr "Striimipalvelin"
+
+msgid "Play and record through StreamProxyCockpit, which keeps the ad breaks of the streams from disturbing playback and recordings. Off: the bouquet holds the real stream addresses. The bouquet of each setting is kept, so changing it switches between them; one that doesn't exist yet, or is older than 5 hours, is generated."
+msgstr "Toista ja tallenna StreamProxyCockpitin kautta; se estää striimeissä olevia mainoskatkoja häiritsemästä toistoa ja tallennuksia. Ei-asetuksella kanavalista sisältää varsinaiset striimiosoitteet. Kunkin asetuksen mukainen kanavalista säilytetään, joten asetusta vaihtamalla siirrytään vastaavaan listaan. Jos listaa ei vielä ole olemassa tai se on yli 5 tuntia vanha, sellainen luodaan."
+
+msgid "Log level"
+msgstr "Lokitaso"
+
+msgid "Select the level for debug logging."
+msgstr "Valitse debug-lokituksen taso."
+
+msgid "CockpitActions"
+msgstr "Cockpit Toiminnot"
